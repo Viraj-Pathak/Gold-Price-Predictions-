@@ -1,1 +1,1 @@
-# Gold-Price-Predictions-
+# Gold-Price-Prediction-Model
